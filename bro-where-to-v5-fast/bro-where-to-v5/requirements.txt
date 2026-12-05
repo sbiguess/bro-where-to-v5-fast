@@ -1,0 +1,9 @@
+streamlit>=1.50
+requests
+python-dotenv
+google-genai
+pandas
+pydeck
+Unidecode
+pytest
+streamlit-geolocation
